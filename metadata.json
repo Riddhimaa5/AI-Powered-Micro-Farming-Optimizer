@@ -1,0 +1,7 @@
+{
+  "name": "AI Micro Farming Optimizer",
+  "description": "A mobile-friendly platform for farmers to detect plant diseases and get agricultural advice using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
