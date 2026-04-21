@@ -1,61 +1,147 @@
-HEAD
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌱 AI Micro Farming Optimizer
 
-# Run and deploy your AI Studio app
+AI Micro Farming Optimizer is a web-based application that helps farmers detect plant diseases using a trained CNN model and provides useful farming suggestions.
 
-This contains everything you need to run your app locally.
+Farmers can upload an image of a plant leaf, and the system analyzes it to identify possible diseases and suggest treatments. The application is designed to be simple, fast, and accessible for rural users.
 
-View your app in AI Studio: https://ai.studio/apps/766114c6-b7d1-405b-8b2a-2aa8a16bfc28
+---
 
-## Run Locally
+## 🚜 Problem
 
-**Prerequisites:**  Node.js
+Farmers often face difficulty in identifying plant diseases at an early stage due to:
 
+* Lack of expert guidance
+* Limited digital tools
+* Language barriers
+* Low internet connectivity
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-AI Micro Farming Optimizer
+This can lead to crop damage and reduced productivity.
 
-AI Micro Farming Optimizer is a web application that helps farmers detect plant diseases and get farming advice using AI.
+---
 
-Farmers can upload a photo of a plant leaf, and the system analyzes it to identify possible diseases. The platform then provides treatment suggestions and allows farmers to ask questions using an AI chatbot.
+## 💡 Solution
 
-The goal of this project is to make farming support simple, accessible, and available in multiple languages, especially for farmers in rural areas.
+This project provides:
 
-Features
+* AI-based plant disease detection using CNN
+* Treatment suggestions for detected diseases
+* A chatbot for farming-related queries
+* Multilingual support
+* Mobile-friendly interface
 
-Plant Disease Detection
-Farmers can upload an image of a plant leaf to detect possible diseases and receive treatment suggestions.
+---
 
-AI Chatbot
-Farmers can ask questions about crop diseases, fertilizers, irrigation, and other farming topics.
+## ✨ Features
 
-Multilingual Support
-The platform supports multiple languages such as English, Hindi, Kannada, Tamil, Telugu, Malayalam, Marathi, Bengali, Gujarati, and Punjabi.
+* **Plant Disease Detection**
+  Upload a leaf image and get disease prediction with confidence score.
 
-Mobile Friendly
-The interface is designed to work well on mobile phones.
+* **CNN Model (Trained)**
+  A Convolutional Neural Network is trained on plant leaf images for classification.
 
-Low Internet Optimization
-The system uses image compression and lightweight design so it can work in areas with slow internet.
+* **AI Chatbot**
+  Farmers can ask questions related to crops, diseases, and treatments.
 
-Tech Stack
+* **Multilingual Support**
+  Supports multiple Indian languages for better accessibility.
+
+* **Low Internet Optimization**
+  Lightweight design with image compression for rural usage.
+
+---
+
+## 🧠 Tech Stack
 
 Frontend: React, Tailwind CSS
-Backend: Python (FastAPI / Flask)
-AI Model: TensorFlow / PyTorch
-Database: MySQL
+Backend: FastAPI (Python)
+Machine Learning: TensorFlow (CNN Model)
+Database: MySQL (optional)
 
-Project Structure
-ai-micro-farming-optimizer
+---
+
+## 📁 Project Structure
+
+## AI Micro Farming Optimizer
+
+```text
+frontend/
+│   ├── src/
+│   └── package.json
 │
-├── frontend
-├── backend
-├── database
+├── backend/
+│   ├── app.py
+│   ├── model/
+│   │   ├── train.py
+│   │   ├── model.h5
+│   │   └── labels.json
+│
 └── README.md
-d7a797bfdbe0218f830113167e3b5dc4464534ae
+```.
+---
+
+## ⚙️ How It Works
+
+1. User uploads a plant leaf image
+2. The backend preprocesses the image
+3. The CNN model predicts the disease
+4. The result (disease + confidence + treatment) is returned
+5. The frontend displays the result
+
+---
+
+## ▶️ How to Run
+
+### 1. Clone the repository
+
+git clone <https://github.com/Riddhimaa5/AI-Powered-Micro-Farming-Optimizer>
+cd AI Micro Farming Optimizer
+
+---
+
+### 2. Run Backend
+
+cd backend
+pip install -r requirements.txt
+uvicorn app:app --reload
+
+---
+
+### 3. Run Frontend
+
+cd frontend
+npm install
+npm run dev
+
+---
+
+## 🧪 Example Output
+
+Input: Plant leaf image
+Output:
+
+* Disease: Tomato Early Blight
+* Confidence: 91%
+* Treatment: Use fungicide, remove infected leaves
+
+---
+
+## 🚀 Future Scope
+
+* Improve model accuracy with larger datasets
+* Add real-time disease detection using camera
+* Integrate weather-based farming alerts
+* Add voice-based interaction for farmers
+
+---
+
+## 📚 References
+
+* PlantVillage Dataset
+* TensorFlow Documentation
+* Research papers on plant disease detection
+
+---
+
+## 📌 Note
+
+This project is developed for academic and educational purposes.
